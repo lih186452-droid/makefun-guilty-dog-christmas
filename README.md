@@ -5,6 +5,8 @@
 
 A golden retriever in a paper crown looks just as shocked as you are that Christmas dinner has vanished. One paw is still on the platter.
 
+He might have gotten away with the cranberry paw prints if the gravy hadn’t been dripping from his chin.
+
 ![Watercolor of a wide-eyed dog beside a bare bone and cranberry paw prints](guiltydog.jpg)
 
 ## Run
